@@ -14,5 +14,6 @@ More projects are on the way.
 
 ### Find us
 
+- [peerfw.com](https://peerfw.com)
 - [Discord](https://discord.vice-vi.net)
 - [vice-vi.net](https://vice-vi.net)
