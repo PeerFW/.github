@@ -16,5 +16,3 @@ More projects are on the way.
 
 - [Discord](https://discord.vice-vi.net)
 - [vice-vi.net](https://vice-vi.net)
-
-<sub>PeerFW is independent and not affiliated with, endorsed or sponsored by Rockstar Games or Take-Two Interactive.</sub>
