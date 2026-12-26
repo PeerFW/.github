@@ -8,7 +8,7 @@
 
 ### Our projects
 
-- **[vice:VI](https://vice-vi.net)**: our multiplayer framework for Grand Theft Auto VI.
+- **[vice:VI](https://vice-vi.net)**: our experience platform for the latest RAGE title, set in Vice City.
 
 More projects are on the way.
 
